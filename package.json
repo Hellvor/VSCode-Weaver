@@ -4,7 +4,11 @@
   "description": "Better tools for making websites in VSCode.",
   "version": "0.0.1",
   "publisher": "Axis",
-  "icon": "weaver-icon.png",
+  "icon": "resources/weaver-icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Hellvor/VSCode-Weaver.git"
+  },
   "engines": {
     "vscode": "^1.85.0"
   },

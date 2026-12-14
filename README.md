@@ -65,9 +65,6 @@ The CSS palette will work on it's own! Simply click an entry to copy it!
 
 ## Feedback and Contributions
 
-- [Explain where users can report bugs or request features.]
-- [Add contribution instructions if contributions are welcome.]
+- Post issues at [https://github.com/Hellvor/VSCode-Weaver/issues](https://github.com/Hellvor/VSCode-Weaver/issues)
 
-## License
-
-- [State the project's license and link to its license file.]
+[MIT License](LICENCE.txt)
