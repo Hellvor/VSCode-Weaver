@@ -1,0 +1,21 @@
+<svg width="24" height="24" xmlns="http://www.w3.org/2000/svg">
+ <g id="Layer_1">
+  <title>Layer 1</title>
+  <ellipse stroke="#7fff00" fill-opacity="0" ry="5.28119" rx="3.77551" id="svg_1" cy="17.625" cx="12" fill="#7fff00"/>
+  <ellipse stroke="#7fff00" ry="2.78409" rx="3.125" id="svg_3" cy="8.96591" cx="12" fill-opacity="0" fill="#7fff00"/>
+  <path d="m9.81818,6.80682c-0.34091,-1.47727 0.76949,-2.96947 0.97352,-3.08107" id="svg_10" fill-opacity="0" stroke="#7fff00" fill="none"/>
+  <path stroke="#7fff00" d="m14.04562,6.78105c0.33621,-1.47727 -0.75887,-2.96948 -0.9601,-3.08107" id="svg_11" fill-opacity="0" fill="none"/>
+  <g stroke="null" id="svg_16">
+   <line stroke="#7fff00" id="svg_12" y2="7.11731" x2="4.12185" y1="11.80977" x1="11.0501" fill-opacity="0" fill="none"/>
+   <line stroke="#7fff00" id="svg_13" y2="11.01712" x2="2.38979" y1="12.44388" x1="10.81236" fill-opacity="0" fill="none"/>
+   <line stroke="#7fff00" id="svg_14" y2="14.82181" x2="1.98225" y1="12.98288" x1="9.86143" fill-opacity="0" fill="none"/>
+   <line stroke="#7fff00" id="svg_15" y2="18.34115" x2="3.40865" y1="12.15853" x1="10.67652" fill-opacity="0" fill="none"/>
+  </g>
+  <g id="svg_21">
+   <line id="svg_17" y2="7.18199" x2="19.45213" y1="11.87445" x1="12.98415" fill-opacity="0" stroke="#7fff00" fill="none"/>
+   <line id="svg_18" y2="11.0818" x2="21.06912" y1="12.50856" x1="13.20609" fill-opacity="0" stroke="#7fff00" fill="none"/>
+   <line id="svg_19" y2="14.8865" x2="21.44959" y1="13.04756" x1="14.09385" fill-opacity="0" stroke="#7fff00" fill="none"/>
+   <line id="svg_20" y2="18.40584" x2="20.11795" y1="12.22321" x1="13.33291" fill-opacity="0" stroke="#7fff00" fill="none"/>
+  </g>
+ </g>
+</svg>

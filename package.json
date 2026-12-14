@@ -1,0 +1,123 @@
+{
+  "name": "vscode-weaver",
+  "displayName": "VSCode Weaver",
+  "description": "Better tools for making websites in VSCode.",
+  "version": "0.0.1",
+  "publisher": "Axis",
+  "icon": "weaver-icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "extensionKind": [
+    "ui"
+  ],
+  "main": "./src/extension.js",
+  "browser": "./src/extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "languages": [
+      {
+        "id": "css",
+        "configuration": "./language-configuration.json"
+      },
+      {
+        "id": "scss",
+        "configuration": "./language-configuration.json"
+      },
+      {
+        "id": "less",
+        "configuration": "./language-configuration.json"
+      },
+      {
+        "id": "html",
+        "configuration": "./language-configuration-html.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "vscode-weaver.lineNumberAction",
+        "title": "Add Bookmark"
+      },
+      {
+        "command": "vscode-weaver.deleteBookmark",
+        "title": "Delete Bookmark"
+      },
+      {
+        "command": "vscode-weaver.searchBookmarks",
+        "title": "Search Bookmarks",
+        "icon": "$(search)"
+      },
+      {
+        "command": "vscode-weaver.refreshPalette",
+        "title": "Refresh Palette",
+        "icon": "$(refresh)"
+      }
+    ],
+    "menus": {
+      "editor/lineNumber/context": [
+        {
+          "command": "vscode-weaver.lineNumberAction",
+          "group": "navigation"
+        },
+        {
+          "command": "vscode-weaver.deleteBookmark",
+          "group": "navigation"
+        }
+      ],
+      "view/item/context": [
+        {
+          "command": "vscode-weaver.deleteBookmark",
+          "when": "view == vscode-weaver.bookmarksView && viewItem == bookmarkItem",
+          "group": "inline"
+        }
+      ],
+      "view/title": [
+        {
+          "command": "vscode-weaver.searchBookmarks",
+          "when": "view == vscode-weaver.bookmarksView",
+          "group": "navigation"
+        },
+        {
+          "command": "vscode-weaver.refreshPalette",
+          "when": "view == vscode-weaver.paletteView",
+          "group": "navigation"
+        }
+      ]
+    },
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "vscode-weaver-bookmarks",
+          "title": "Weaver",
+          "icon": "resources/weaver.svg"
+        }
+      ]
+    },
+    "views": {
+      "vscode-weaver-bookmarks": [
+        {
+          "id": "vscode-weaver.bookmarksView",
+          "name": "Bookmarks",
+          "icon": ""
+        },
+        {
+          "id": "vscode-weaver.paletteView",
+          "name": "CSS Palette",
+          "icon": ""
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "build": "npm run package",
+    "check": "node --check src/extension.js",
+    "package": "vsce package",
+    "vscode:prepublish": "npm run check"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^4.1.1"
+  }
+}
