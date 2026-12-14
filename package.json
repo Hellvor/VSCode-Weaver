@@ -1,9 +1,9 @@
 {
-  "name": "vscode-weaver",
+  "name": "vscode-weaver-axisda",
   "displayName": "VSCode Weaver",
   "description": "Better tools for making websites in VSCode.",
   "version": "0.0.1",
-  "publisher": "Axis",
+  "publisher": "AxisDaProot",
   "icon": "resources/weaver-icon.png",
   "repository": {
     "type": "git",
